@@ -4,6 +4,7 @@ layout: post
 date: 2015-01-03 20:00
 image: "/assets/images/markdown.jpg"
 hidden: true
+sitemap: false
 tag:
 - dev
 - markdown

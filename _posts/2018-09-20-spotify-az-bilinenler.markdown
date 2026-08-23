@@ -7,6 +7,7 @@ tag:
 - spotify
 - müzik
 hidden: true
+sitemap: false
 star: false
 category: blog
 categories: 

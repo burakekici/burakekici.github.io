@@ -5,6 +5,7 @@ date: 2015-01-02 20:00
 image: /assets/images/markdown.jpg
 headerImage: true
 hidden: true
+sitemap: false
 tag:
 - dev
 - markdown

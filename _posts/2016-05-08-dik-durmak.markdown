@@ -6,6 +6,7 @@ tag:
 - life
 - sağlık
 hidden: true
+sitemap: false
 category: blog
 categories: 
 - mix

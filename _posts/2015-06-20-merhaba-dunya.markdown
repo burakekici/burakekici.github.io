@@ -5,6 +5,7 @@ date: 2015-06-20 20:00
 tag:
 - life
 hidden: true
+sitemap: false
 star: false
 category: blog
 categories: 

@@ -8,6 +8,7 @@ tag:
 - bilgisayar mühendisliği
 star: false
 hidden: true
+sitemap: false
 category: blog
 categories: 
 - mix
