@@ -26,9 +26,8 @@ url: https://burakekici.com
 
 permalink: /:title/
 
-# To enable google analytics, supply your token below
-analytics-google: 'UA-52187271-1'
-google_analytics: UA-52187271-1
+# Google Analytics 4 measurement ID
+google_analytics: G-YEH2ZD5WTM
 
 # To enable piwik tracking, supply your url & site ID below
 # analytics-piwik-url: 'piwik.my-host.com'
@@ -120,6 +119,7 @@ plugins:
 #    base_url: https://github.com
 
 sass:
+  style: compressed
   silence_deprecations:
     - import
 

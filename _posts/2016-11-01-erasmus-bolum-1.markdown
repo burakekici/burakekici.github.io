@@ -128,7 +128,7 @@ Ve vize görüşmesine saat 15.50’de girdim. Yaklaşık 6 saat boyunca **telef
 
 ## Kaynaklar
 
-- [Erasmus İşlemlerim](http://burakekici.com/wp-content/uploads/2017/01/Erasmus_Log.xlsx)
+- [Erasmus İşlemlerim](/assets/images/2016/erasmus/Erasmus_Log.xlsx)
 - [iData](http://idata.com.tr/tr/)
 - [Hacettepe AB Koordinatörlüğü](https://www.abofisi.hacettepe.edu.tr/)
 

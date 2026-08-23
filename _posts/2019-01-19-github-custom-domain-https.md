@@ -19,7 +19,7 @@ Merhaba,
 
 Elinizde bir adet özel alan adı (custom domain) var, bu alan adını GitHub Pages sunucularında barındırıyorsunuz ve bu siteye SSL sertifikası ekleyerek HTTPS bağlantısı kurulmasını istiyorsanız bu yazı sizin için. 
 
-2017 Aralık ayında sitemi Wordpress'ten Jekyll'a taşımış ve GitHub sunucularında barındırmaya başlamıştım. 14 aydır herhangi bir sorun ya da zorluk yaşamadım. Bu geçişle ilgili [şöyle bir yazı](burakekici.com/tasindik) yazmıştım.
+2017 Aralık ayında sitemi Wordpress'ten Jekyll'a taşımış ve GitHub sunucularında barındırmaya başlamıştım. 14 aydır herhangi bir sorun ya da zorluk yaşamadım. Bu geçişle ilgili [şöyle bir yazı](/tasindik/) yazmıştım.
 
 GitHub Pages, özel alan adları için 2018 Mayıs'ından itibaren HTTPS bağlantı desteği sunmaya [başlamış](https://github.blog/2018-05-01-github-pages-custom-domains-https/). Birkaç kısa adımda nasıl yapılacağına birlikte bakalım.
 
