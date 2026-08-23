@@ -2,26 +2,36 @@
 layout: page
 title: Home
 ---
-<!--<section class="list">
-	{% if site.posts.size == 0 %}
-		<p class="text-center">Nothing published yet!</p>
-	{% elsif site.paginate %}
-		{% for post in paginator.posts %}
-			{% if post.category == 'blog' %}
-				{% if post.hidden != true %}
-					{% include blog-post.html %}
-				{% endif %}
-			{% endif %}
-		{% endfor %}
+<section class="home-intro">
+	<h1>Burak Ekici</h1>
+	<p class="tagline">Software engineer building tools and games.</p>
+	<p class="location">Ankara, Türkiye</p>
+</section>
 
-		{% include pagination.html%}
-	{% else %}
+<section class="home-section">
+	<div class="section-heading">
+		<h2>Latest Writing</h2>
+	</div>
+	<div class="post-list compact">
+		{% assign shown_posts = 0 %}
 		{% for post in site.posts %}
-			{% if post.category == 'blog' %}
-				{% if post.hidden != true %}
-					{% include blog-post.html %}
-				{% endif %}
+			{% if post.hidden != true and shown_posts < 5 %}
+				{% include blog-post.html %}
+				{% assign shown_posts = shown_posts | plus: 1 %}
 			{% endif %}
 		{% endfor %}
-	{% endif %}
-</section>-->
+	</div>
+	<a class="text-link" href="{{ site.url }}/blog">View all writing →</a>
+</section>
+
+<section class="home-section">
+	<div class="section-heading">
+		<h2>Elsewhere</h2>
+	</div>
+	<nav class="elsewhere" aria-label="Elsewhere">
+		{% if site.github %}<a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener">{% include icon.html name="github" %}<span>GitHub</span><span class="elsewhere-arrow" aria-hidden="true">↗</span></a>{% endif %}
+		{% if site.linkedin %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener">{% include icon.html name="linkedin" %}<span>LinkedIn</span><span class="elsewhere-arrow" aria-hidden="true">↗</span></a>{% endif %}
+		{% if site.spotify %}<a href="https://open.spotify.com/user/{{ site.spotify }}" target="_blank" rel="noopener">{% include icon.html name="spotify" %}<span>Spotify</span><span class="elsewhere-arrow" aria-hidden="true">↗</span></a>{% endif %}
+		{% if site.email %}<a href="mailto:{{ site.email }}">{% include icon.html name="email" %}<span>Email</span><span class="elsewhere-arrow" aria-hidden="true">→</span></a>{% endif %}
+	</nav>
+</section>

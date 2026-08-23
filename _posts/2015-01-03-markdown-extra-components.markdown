@@ -5,9 +5,8 @@ date: 2015-01-03 20:00
 image: "/assets/images/markdown.jpg"
 hidden: true
 tag:
+- dev
 - markdown
-- components
-- extra
 category: blog
 author: ekici
 description: Markdown summary with different options

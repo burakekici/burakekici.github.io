@@ -1,6 +1,9 @@
-<div class="item {% if post.star %}star{% endif %}">
+<article class="item {% if post.star %}star{% endif %}">
     <a class="url" href="{{ site.url }}{{ post.url }}">
-        <aside class="date"><time datetime="{{ post.date | date:"%d-%m-%Y" }}">{{ post.date | date: "%d %b, %Y" }}</time></aside>
-        <h3 class="title">{{ post.title }}</h3>
+        <time class="date" datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date: "%d %b, %Y" }}</time>
+        <span class="post-text">
+            <span class="title">{{ post.title }}</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
     </a>
-</div>
+</article>

@@ -3,17 +3,10 @@ title: "Erasmus #2: Freiburg, Tecrübeler ve Anılar"
 layout: post
 date: 2017-02-01 20:00
 tag:
+- seyahat
 - erasmus
 - almanya
-- freiburg
-- dersler
-- ekonomi
-- yaşam
-- adaptasyon
-- öğrenci
-- dil öğrenme
-- almanca
-- ulaşım
+- avrupa
 category: blog
 categories: 
 - mix

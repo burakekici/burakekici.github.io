@@ -5,11 +5,7 @@ date: 2018-05-21 20:00
 image: /assets/images/2018/seker/cover.jpg
 headerImage: false
 tag:
-- şeker
-- nbş
-- nişasta bazlı şeker
-- bağımlılık
-- beslenme
+- life
 - sağlık
 hidden: true
 star: false

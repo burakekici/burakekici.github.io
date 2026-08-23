@@ -3,12 +3,9 @@ title: "Taşındık! Wordpress'ten Jekyll'a Göç Rehberi"
 layout: post
 date: 2017-12-02 20:00
 tag:
-- migrate
-- blog
-- wordpress
+- dev
 - jekyll
-- github
-- hosting
+- github pages
 hidden: false
 category: blog
 categories: 

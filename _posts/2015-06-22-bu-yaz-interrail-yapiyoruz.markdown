@@ -3,9 +3,9 @@ title: "Bu Yaz Interrail Yapıyoruz!"
 layout: post
 date: 2015-06-22 20:00
 tag:
+- seyahat
 - interrail
 - avrupa
-- seyahat
 category: blog
 categories: 
 - mix
@@ -87,4 +87,3 @@ Hazırlıklar bitti gibi? Çantanızı, pasaportunuzu, biletlerinizi bir kez dah
 - [InterrailTurkiye.com](http://interrailturkiye.com)
 - [PlansizGezgin.net](http://plansizgezgin.net/kategori/interrail)
 - Faydasını gördüğüm [bir blog](https://mksengun.wordpress.com/interrail)
-

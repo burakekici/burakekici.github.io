@@ -3,10 +3,11 @@ title: "Erasmus #1: Karar ve Vize Alma Süreci"
 layout: post
 date: 2016-11-01 20:00
 tag:
+- seyahat
 - erasmus
 - almanya
-- freiburg
-- vize alma
+- avrupa
+- vize
 category: blog
 categories: 
 - mix

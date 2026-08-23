@@ -3,9 +3,10 @@ title: "Interrail için Schengen Vizesi Başvurusu"
 layout: post
 date: 2015-06-26 20:00
 tag:
+- seyahat
 - interrail
-- schengen
-- vize alma
+- avrupa
+- vize
 category: blog
 categories: 
 - mix

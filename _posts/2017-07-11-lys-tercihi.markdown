@@ -3,19 +3,9 @@ title: "Tercih Yapacaklara Tavsiyeler: Bilgisayar Mühendisliği ve Hacettepe Ü
 layout: post
 date: 2017-07-11 20:00
 tag:
-- bilgisayar bilimi
+- life
+- eğitim
 - bilgisayar mühendisliği
-- yazılım mühendisliği
-- hacettepe üniversitesi
-- hübbm
-- hacettepe
-- üniversite
-- ygs
-- lys
-- tercih
-- yks
-- ayt
-- tyt
 star: false
 hidden: true
 category: blog

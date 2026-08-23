@@ -1,80 +1,208 @@
-.home,
-.blog,
-.dev,
-.mix,
-.projects
-    margin-top: 125px
+.home
+    max-width: 760px
 
-    > .list
-        border-top: 1px solid $epsilon
-        margin-top: 30px
-        padding-top: 40px
-        position: relative
+.home-intro
+    margin: 0 0 96px
 
-        &:before
-            display: block
-            content: " "
-            width: 7px
-            height: 7px
-            border: $epsilon 1px solid
-            position: absolute
-            top: -5px
-            left: 50%
-            margin-left: -5px
-            background: $omega
-            box-shadow: $omega 0 0 0 5px
-            border-radius: 3px
-
-.home > .list,
-.blog > .list,
-.dev > .list,
-.mix > .list,
-.projects > .list
-    > .item
-        display: block
-        width: 95%
-        margin: 0 auto
-
-    > .item > .url
-        width: 100%
-        display: block
-        padding: 20px 0
-        text-decoration: none
-
-    > .item > .url > .title
+    > h1
         margin: 0
-        width: 75%
+        font-size: clamp(4.8rem, 8vw, 7.2rem)
+        line-height: 1
+        letter-spacing: 0
+        font-weight: 700
+
+    > .tagline
+        max-width: 520px
+        margin: 20px 0 0
+        color: $beta
+        font-size: clamp(2.2rem, 4vw, 3.2rem)
+        line-height: 1.25
         font-weight: 500
-        transition: all ease-in-out .2s
 
-    > .item:hover > .url > .title
-        color: $delta
-
-    // maybe we can't nest html5 elements
-    // can you help me?
-    aside
-        position: relative
-        top: 2px
-        margin: 0
-        width: 25%
-        float: right
-        font-weight: 300
+    > .location
         color: $gama
-        text-align: right
-        transition: all ease-in-out .2s
+        margin-top: 24px
+        font-size: 1.6rem
 
-    .item:hover .url aside
-        color: $alpha
+.home-section
+    margin: 0 0 72px
 
-.blog > .list > .item > .url,
-.dev > .list > .item > .url,
-.mix > .list > .item > .url,
-.projects > .list > .item > .url
-    > .title
-        display: inline
+.section-heading
+    display: flex
+    align-items: center
+    gap: 16px
+    margin: 0 0 16px
 
-    > .emoji
-        display: inline
-        position: relative
-        top: -4px
-        margin-right: 10px
+    &:after
+        content: ""
+        height: 1px
+        background: $epsilon
+        flex: 1
+
+    > h2
+        margin: 0
+        color: $gama
+        font-size: 1.2rem
+        line-height: 1
+        letter-spacing: 0
+        text-transform: uppercase
+        font-weight: 700
+
+.post-list
+    border-top: 1px solid $epsilon
+
+    > .item
+        border-bottom: 1px solid $epsilon
+
+        > .url
+            display: grid
+            grid-template-columns: 112px minmax(0, 1fr) 24px
+            align-items: baseline
+            gap: 24px
+            padding: 18px 0
+            color: $beta
+            text-decoration: none
+
+            > .date
+                color: $gama
+                font-size: 1.4rem
+                white-space: nowrap
+
+            > .post-text
+                display: grid
+                gap: 6px
+                min-width: 0
+
+            .title
+                color: $beta
+                font-size: 2rem
+                font-weight: 600
+                line-height: 1.35
+
+            > .arrow
+                color: $gama
+                justify-self: end
+
+            &:hover
+                .title,
+                > .arrow
+                    color: $delta
+
+    &.compact
+        margin-bottom: 24px
+
+.text-link
+    display: inline-block
+    margin-top: 8px
+    color: $beta
+    text-decoration: none
+    border-bottom: 1px solid $epsilon
+    padding-bottom: 3px
+
+    &:hover
+        border-color: $delta
+
+.elsewhere
+    display: grid
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+    gap: 12px 32px
+    max-width: 360px
+
+    > a
+        display: flex
+        align-items: center
+        gap: 10px
+        color: $beta
+        text-decoration: none
+        border-bottom: 1px solid $epsilon
+        padding-bottom: 8px
+
+        > i,
+        > svg
+            width: 16px
+            height: 16px
+            flex: 0 0 16px
+            color: $gama
+            fill: currentColor
+
+        > .elsewhere-arrow
+            margin-left: auto
+            color: $gama
+
+        &:hover
+            border-color: $delta
+
+            > i,
+            > svg,
+            > .elsewhere-arrow
+                color: $delta
+
+.archive-header
+    margin: 0 0 56px
+
+    > h1
+        margin: 0 0 16px
+        font-size: clamp(4rem, 8vw, 6.4rem)
+        line-height: 1.05
+
+    > p
+        max-width: 460px
+        color: $gama
+        font-size: 2rem
+        line-height: 1.5
+
+.archive-categories
+    display: flex
+    flex-wrap: wrap
+    gap: 8px 20px
+    margin-top: 32px
+
+    > a
+        color: $gama
+        font-size: 1.4rem
+        text-decoration: none
+        border-bottom: 1px solid transparent
+        padding-bottom: 4px
+
+        &:first-child,
+        &:hover
+            color: $beta
+            border-color: $delta
+
+.writing-archive
+    margin-bottom: 64px
+
+.archive-year
+    margin: 56px 0 16px
+    color: $gama
+    font-size: 1.4rem
+    font-weight: 700
+
+@media #{$below}
+    .home-intro
+        margin-bottom: 64px
+
+        > h1
+            font-size: clamp(4rem, 14vw, 5.6rem)
+
+        > .tagline
+            font-size: 2.1rem
+
+    .post-list > .item > .url
+        grid-template-columns: minmax(0, 1fr) 24px
+        gap: 8px 16px
+
+        > .date
+            grid-column: 1 / -1
+            grid-row: 2
+
+        > .post-text
+            grid-column: 1
+            grid-row: 1
+
+        > .arrow
+            grid-column: 2
+            grid-row: 1
+
+    .elsewhere
+        grid-template-columns: 1fr

@@ -3,7 +3,7 @@ title: "Merhaba Dünya!"
 layout: post
 date: 2015-06-20 20:00
 tag:
-- ilk yazı
+- life
 hidden: true
 star: false
 category: blog

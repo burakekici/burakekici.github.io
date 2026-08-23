@@ -5,16 +5,9 @@ date: 2019-07-06 10:00
 image: /assets/images/2019/clean-code/cover.jpg
 headerImage: false
 tag:
-- clean code
-- temiz kod
-- yazılım
-- programlama
-- craftsmanship
-- ustalık
+- dev
 - kitap
-- özet
-- uncle bob
-- robert martin
+- clean code
 category: blog
 categories: 
 - dev
@@ -257,4 +250,3 @@ Bu kitaptan edindiğim en kıymetli ders şu oldu: temiz kod bir çırpıda yaz�
 İlgilenen olursa bana ulaştığı takdirde notlarımın İngilizce halini gönderebilirim. 
 
 Kodlarınız temiz, gününüz güzel olsun; hoşça kalın! 
-

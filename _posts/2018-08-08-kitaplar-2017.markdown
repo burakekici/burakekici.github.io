@@ -4,10 +4,7 @@ layout: post
 date: 2018-08-08 20:00
 tag:
 - kitap
-- okumak
-- özet
-- alıntı
-- yorum
+- okuma notları
 hidden: false
 star: false
 category: blog
@@ -242,4 +239,3 @@ Bir de notlarınızı yönetmek için hangi platformu kullanıyorsunuz (Google K
 <br>
 
 Şimdilik benden bu kadar.  Kitapsız gününüz geçmesin, sevgiyle kalın! 
-

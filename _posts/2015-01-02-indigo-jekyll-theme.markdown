@@ -2,7 +2,9 @@
 title: ":ramen: Indigo, minimalist jekyll theme"
 layout: post
 date: 2015-01-02 20:00
-tag: jekyll
+tag:
+- dev
+- jekyll
 image: https://koppl.in/indigo/assets/images/jekyll-logo-light-solid.png
 headerImage: true
 projects: true

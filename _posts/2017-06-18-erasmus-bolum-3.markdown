@@ -3,10 +3,10 @@ title: "Erasmus #3: Sonuç"
 layout: post
 date: 2017-06-18 20:00
 tag:
+- seyahat
 - erasmus
 - almanya
-- freiburg
-- sonuç
+- avrupa
 category: blog
 categories: 
 - mix

@@ -6,8 +6,8 @@ image: /assets/images/markdown.jpg
 headerImage: true
 hidden: true
 tag:
+- dev
 - markdown
-- elements
 star: true
 category: blog
 author: ekici

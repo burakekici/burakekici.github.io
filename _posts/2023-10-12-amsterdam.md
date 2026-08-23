@@ -5,11 +5,8 @@ date: 2023-10-12 10:00
 image: /assets/images/2023/amsterdam/cover.jpeg
 headerImage: true
 tag:
-- hollanda
-- amsterdam
-- avrupa
 - seyahat
-- gezi
+- avrupa
 category: blog
 categories: 
 - mix

@@ -3,11 +3,9 @@ title: "Unity'de HTTP İstekleri Nasıl Yönetilir?"
 layout: post
 date: 2018-10-27 10:00
 tag:
-- unity3d
-- backend
-- http
-- websocket
-- multiplayer
+- dev
+- unity
+- oyun geliştirme
 hidden: false
 star: false
 category: blog
@@ -88,4 +86,3 @@ Soru ve görüşlerinizi yorum olarak paylaşabilirsiniz. Hoşça kalın! :)
 [5]: https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html 
 [6]: https://github.com/SaladLab/Json.Net.Unity3D
 [7]: https://github.com/floatinghotpot/socket.io-unity
-

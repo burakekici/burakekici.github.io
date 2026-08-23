@@ -1,46 +1,75 @@
-.nav,
-.nav-home
+.site-nav
+    display: flex
+    align-items: center
+    justify-content: space-between
+    gap: 24px
+    margin: 0 0 96px
+    font-family: $fontSans
+
+    > .site-brand
+        display: inline-flex
+        align-items: center
+        gap: 10px
+        color: $beta
+        font-size: 1.4rem
+        font-weight: 700
+        letter-spacing: 0
+        text-decoration: none
+        border-bottom: 1px solid transparent
+        padding-bottom: 4px
+
+        > img
+            display: block
+            width: 24px
+            height: 24px
+            flex: 0 0 24px
+
+        &.active,
+        &:hover
+            color: $delta
+            border-color: $delta
+
     > .list
         list-style: none
         margin: 0
-        padding: 0 13px 0
+        padding: 0
+        display: flex
+        align-items: center
+        gap: 24px
 
         > .item
-            display: inline-block
+            display: block
 
         > .item > .link
             display: inline-block
-            font-weight: $thin-font
+            color: $gama
+            font-weight: 500
             font-size: 1.4rem
-            padding: 20px 10px
+            line-height: 1
+            padding-bottom: 4px
             text-decoration: none
+            border-bottom: 1px solid transparent
 
-.nav
-    position: absolute
-    right: 0
-    top: 30px
-
-    > .list
-        padding: 0 13px 0
-
-        > .item > .link
-            font-size: 1.4rem
-            padding: 20px 10px
-
-.nav-home
-    margin-top: 40px
-    text-align: center
-
-    > .list
-        padding: 0
-
-        > .item > .link
-            font-size: 2rem
-            padding: 7px 15px
-            margin: 0
-            border-radius: 4%
-            transition: all .4s ease-in-out
-            width: 70px
-
+            &.active,
             &:hover
-                color: $alpha
+                color: $beta
+                border-color: $delta
+
+    @media #{$below}
+        margin-bottom: 64px
+        gap: 10px
+
+        > .site-brand
+            gap: 7px
+            font-size: 1.2rem
+
+            > img
+                width: 20px
+                height: 20px
+                flex-basis: 20px
+
+        > .list
+            gap: 10px
+
+            > .item > .link
+                font-size: 1.2rem

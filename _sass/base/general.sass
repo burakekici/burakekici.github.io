@@ -1,24 +1,35 @@
 body, html
   font-size: 62.5%
 
+:root
+  --background: #{$background-value}
+  --surface: #{$surface-value}
+  --text-primary: #{$text-primary-value}
+  --text-secondary: #{$text-secondary-value}
+  --border: #{$border-value}
+  --accent: #{$accent-value}
+  --accent-hover: #{$accent-hover-value}
+
 body
+  color-scheme: light dark
   line-height: 1
   font: 18px $fontSans
   color: $alpha
   background: $omega
-
-h1, h2, h3, h4
-  font-family: $fontTitle
-  font-weight: 700
-  color: $beta
+  font-weight: 400
   -webkit-font-smoothing: antialiased
   text-rendering: optimizeLegibility
 
+h1, h2, h3, h4
+  font-family: $fontTitle
+  font-weight: 600
+  color: $beta
+  letter-spacing: 0
+
 h1
   font-size: 3.6rem
-  letter-spacing: -1px
   color: $beta
-  font-weight: 800
+  font-weight: 700
 
 h2
   font-size: 2.8rem
@@ -31,21 +42,23 @@ h4
 
 a
   color: $delta
-  text-decoration: underline
-  font-weight: $thin-font
+  text-decoration-thickness: 1px
+  text-underline-offset: 0.18em
+  font-weight: 500
+  transition: color .18s ease, border-color .18s ease, background-color .18s ease
+
+  &:hover
+    color: $accent-hover
 
 p
-  line-height: 1.7
+  line-height: 1.75
   color: $alpha
-  font-weight: 300
-  margin-bottom: 20px
-  letter-spacing: 0.4px
-
-  @media #{$mobile}
-    letter-spacing: 0.2px
+  font-weight: 400
+  margin: 0 0 24px
+  letter-spacing: 0
 
 strong
-  font-weight: 900
+  font-weight: 700
   color: $zeta
 
 //p
@@ -57,13 +70,13 @@ p
     font-family: $fontSansItalic
 
 em 
-  font-style: normal
+  font-style: italic
 
 ul,
 ol
   li
-    line-height: 2.4rem
-    font-weight: 300
+    line-height: 1.7
+    font-weight: 400
     color: $alpha
 
 img,
@@ -73,7 +86,7 @@ iframe
 
 img,
 pre
-  border-radius: 16px
+  border-radius: 8px
 
 figcaption
   position: relative
@@ -85,21 +98,23 @@ figcaption
   text-align: center
   font-size: 1.3rem
   color: $gama
-  font-weight: 300
+  font-weight: 400
 
   @media #{$mobile}
     font-size: 1.2rem
 
 blockquote
   font-family: $fontQuote
-  padding-left: 15px
-  border-left: 3px solid #eee
+  padding-left: 20px
+  margin: 32px 0
+  border-left: 2px solid $epsilon
+  color: $gama
 
 hr
   border: none
   height: 1px
-  margin: 40px auto
-  background: $omega //#eee
+  margin: 48px auto
+  background: $epsilon
   width: 100%
 
 figure.highlight
@@ -107,12 +122,13 @@ figure.highlight
   margin: 0
 
 code
-  padding: 2px 3px
+  padding: 2px 5px
   font-family: $fontMonospace
-  font-size: 12px
+  font-size: 0.82em
   vertical-align: middle
-  background: $omega //#eee
-  border-radius: 2px
+  background: $kappa
+  border: 1px solid $epsilon
+  border-radius: 4px
 
 pre > code,
 tt
@@ -120,38 +136,39 @@ tt
   font-family: $fontMonospace
   font-size: 13px
   line-height: 20px
-  background: $omega
-  border-radius: 2px
+  background: transparent
+  border: 0
+  border-radius: 0
 
 pre
   box-sizing: border-box
-  margin: 0 0 1.75em 0
+  margin: 0 0 32px 0
   width: 100%
-  padding: 5px 10px
+  padding: 16px
   font-family: $fontMonospace
   font-size: 1.2rem
   line-height: 2rem
   overflow: auto
-  background: $omega
+  background: $kappa
   border: 1px solid $epsilon
-  border-radius: 2px
+  border-radius: 8px
 
 .wrapper-normal,
 .wrapper-large
   position: relative
   height: 100%
-  width: 96%
+  width: min(100% - 48px, 960px)
   margin: 0 auto
-  padding-top: 1px
+  padding: 32px 0 1px
 
   @media #{$mobile}
-    width: 88%
+    width: min(100% - 32px, 960px)
 
   @media #{$tablet}
-    width: 88%
+    width: min(100% - 40px, 960px)
 
 .wrapper-normal
-  max-width: 750px
+  max-width: 960px
 
 .wrapper-large
-  max-width: 810px
+  max-width: 960px

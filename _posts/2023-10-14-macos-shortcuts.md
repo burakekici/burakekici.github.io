@@ -5,10 +5,9 @@ date: 2023-10-14 10:00
 image: /assets/images/2023/macos-shortcuts/cover.jpg
 headerImage: true
 tag:
-- mac
+- dev
 - macos
-- shortcuts
-- terminal
+- verimlilik
 category: blog
 categories: 
 - dev

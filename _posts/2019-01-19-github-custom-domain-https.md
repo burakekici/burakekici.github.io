@@ -3,12 +3,9 @@ title: "GitHub'daki Özel Alan Adlarına HTTPS Desteği Sağlamak"
 layout: post
 date: 2019-01-19 09:00
 tag:
-- github
-- custom domain
-- hosting
+- dev
+- github pages
 - https
-- ssl
-- secure
 image: /assets/images/2019/github-https/http-vs-https.png
 headerImage: false
 category: blog

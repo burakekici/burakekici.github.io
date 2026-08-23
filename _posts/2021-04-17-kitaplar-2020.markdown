@@ -6,10 +6,7 @@ image: /assets/images/2021/kitaplar-2020/cover.JPG
 headerImage: false
 tag:
 - kitap
-- okumak
-- alıntı
-- özet
-- notlar
+- okuma notları
 star: false
 category: blog
 categories: 

@@ -1,41 +1,76 @@
 .post
-    margin-top: 125px
+    margin: 0 auto
+    max-width: 760px
 
-    > .title
-        text-align: center
-        margin-bottom: 3rem
+    > .post-hero
+        margin-bottom: 48px
+        padding-bottom: 32px
+        border-bottom: 1px solid $epsilon
 
-    > .date,
+        > .post-kicker
+            color: $delta
+            font-family: $fontSans
+            font-size: 1.2rem
+            font-weight: 700
+            letter-spacing: 0
+            line-height: 1.4
+            margin: 0 0 16px
+            text-transform: uppercase
+
+        > .title
+            margin: 0 0 24px
+            font-size: clamp(3.6rem, 8vw, 6.4rem)
+            line-height: 1.04
+            letter-spacing: 0
+            font-weight: 600
+
+        > .date
+            color: $gama
+            display: block
+            font-size: 1.4rem
+
     > .post-tags
         color: $gama
         font-weight: $thin-font
         font-size: 1.4rem
-        text-transform: uppercase
-        text-align: center
         display: block
-        margin-bottom: 6rem
-        letter-spacing: 1px
-        -webkit-font-smoothing: antialiased
-        text-rendering: optimizeLegibility
-
-    > .date
-        margin-bottom: 2rem
+        margin-bottom: 32px
 
     > .post-tags > .item
-        padding: 2px 8px
-        border-radius: 3px
-        font-size: 1.1rem
-        background: $epsilon
+        padding: 4px 8px
+        border-radius: 4px
+        font-size: 1.2rem
+        background: $kappa
         color: $alpha
-        letter-spacing: 1px
         margin: 3px 1px
         text-decoration: none
         display: inline-block
 
+    > .article-content
+        max-width: 680px
+        font-family: $fontSerif
+        font-size: 2rem
+        line-height: 1.75
+
+        p,
+        li
+            font-family: $fontSerif
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6
+            font-family: $fontSans
+
+        a
+            font-weight: 600
+
     // general style
-    > h2,
-    > h3,
-    > h4
+    h2,
+    h3,
+    h4
         margin-top: 40px
 
         a
@@ -44,17 +79,21 @@
     > .title-image
         max-height: 800px
         display: block
-        margin: 0 auto
+        margin: 0 auto 32px
 
     > .blog-navigation
         font-size: 1.4rem
         display: block
         width: auto
         overflow: hidden
+        border-top: 1px solid $epsilon
+        margin-top: 56px
+        padding-top: 24px
         a
             display: block
             width: 50%
             float: left
             margin: 1em 0
+            text-decoration: none
         .next
             text-align: right

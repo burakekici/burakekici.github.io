@@ -3,9 +3,8 @@ title: "Dik Durmak"
 layout: post
 date: 2016-05-08 20:00
 tag:
+- life
 - sağlık
-- dik durmak
-- postür
 hidden: true
 category: blog
 categories: 
@@ -120,4 +119,3 @@ Sağlıklı günler.
 - [Wikihow.com Improve Your Posture](http://www.wikihow.com/Improve-Your-Posture)
 - [Quora.com](https://www.quora.com/Life-Lessons-What-can-I-learn-in-one-minute-that-will-be-useful-for-the-rest-of-my-life-1/answer/Alicia-Wang-21)
 - [Google Images](https://www.google.com/search?site=&tbm=isch&source=hp&biw=1920&bih=989&q=bad+and+good+posture&oq=bad+and+good+posture&gs_l=img.3..0.559.3381.0.3453.22.12.1.4.4.0.304.1867.0j6j2j1.9.0....0...1ac.1.64.img..9.13.1622...0i30j0i8i30j0i24.TNnVO7X-8oI)
-

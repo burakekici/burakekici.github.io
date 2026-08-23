@@ -3,11 +3,9 @@ title: "Spotify'da Müzik Dinlemek Haricinde Yapılabilecekler"
 layout: post
 date: 2018-09-20 20:00
 tag:
+- life
 - spotify
 - müzik
-- podcast
-- meditasyon
-- yabancı dil öğrenme
 hidden: true
 star: false
 category: blog

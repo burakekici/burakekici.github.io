@@ -4,7 +4,7 @@ layout: post
 date: 2017-09-17 20:00
 tag:
 - kitap
-- okumak
+- okuma
 star: false
 category: blog
 categories: 
@@ -158,4 +158,3 @@ Eğer bu yazı ilginizi çektiyse Serdar Kuzuloğlu’nun yazmış olduğu şu y
 - [Evernote – Araştırma Sonucu](https://www.evernote.com/shard/s9/sh/e968c574-9292-49d0-97ae-e70cfd237459/7715afe21a9b9565)
 - [T24 – TÜİK Araştırması](http://t24.com.tr/haber/tuik-verilerine-gore-turkiyede-kitap-okumaya-ayrilan-zaman-gunde-sadece-1-dakika,370472)
 - [Megcabot.com – Kitap sayfalarındaki kelime sayıları](http://www.megcabot.com/about-meg-cabot/frequently-asked-questions-getting-published/)
-

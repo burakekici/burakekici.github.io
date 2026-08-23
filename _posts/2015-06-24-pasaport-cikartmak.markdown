@@ -3,9 +3,9 @@ title: "Pasaport Çıkartmak"
 layout: post
 date: 2015-06-24 20:00
 tag:
-- pasaport
 - seyahat
 - interrail
+- avrupa
 category: blog
 categories: 
 - mix
