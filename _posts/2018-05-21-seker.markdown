@@ -14,137 +14,135 @@ category: blog
 categories: 
 - mix
 author: ekici
-description: Şeker nedir? Neden zararlıdır?
+description: Şeker türleri, aşırı tüketimin sağlık üzerindeki etkileri ve şeker tüketimini azaltmanın yolları.
 ---
 
 Merhaba,
 
-Bu yazıda şeker nedir, neden zararlıdır ve nasıl azaltabiliriz sorularına yanıt aradım. Daha sağlıklı bir beslenme alışkanlığı edinmek isteyenlere faydalı olması dileklerimle. 
+Bu yazıda şekerin ne olduğuna, farklı şeker türlerine ve fazla şeker tüketiminin sağlık üzerindeki etkilerine bakıyorum. Son bölümde ise günlük şeker tüketimini azaltmak için uygulanabilir birkaç öneri paylaşıyorum.
 
---- 
+En başta önemli bir ayrım yapmak gerekiyor: Buradaki mesele meyve, sebze ve süt gibi besinlerin doğal olarak içerdiği şeker değil; özellikle yiyecek ve içeceklere sonradan eklenen ya da bal, şurup ve meyve suyu gibi ürünlerde yoğun hâlde bulunan **serbest şekerler**. Bir besinin bütünü, içerdiği tek bir bileşenden ibaret değil.
 
-## Şekerin kısa tarihçesi 
+Başlıktaki “uyuşturucu” ifadesini de bilimsel bir sınıflandırma olarak değil, şekerli ürünlere karşı geliştirebildiğimiz güçlü isteğe dikkat çeken bir benzetme olarak kullanıyorum.
 
-Günümüzden yaklaşık 5 bin yıl önce şeker kamışı Hindistan’da fark edilmiş ve _sakkhara_ ismiyle anılmaya başlanmış. Bu isim, _saccharum_ olarak Latince'ye, _sakkharon_ olarak Yunanca'ya, _zucchero_ olarak İtalyanca'ya, _azucar_ olarak İspanyolca'ya, _zucker_ olarak Almanca'ya, _sucre_ olarak Fransızca'ya, _sugar_ olarak İngilizce'ye, _şükker_, _şeker_ ve diğer halleriyle de Türkçe, Farsça ve Arapça dillerine geçmiş.
+---
 
-Avrupa'nın şekerle tanışması, Müslümanların İspanya'ya yerleşmesiyle başlıyor. O dönemde Avrupalılar bu _baharatı_ çok beğeniyor ama bir hayli değerli. 1300'lerde İngiltere'de bir işçinin maaşı ile 1 pound şeker eşdeğer görülüyor. Hem Avrupa'da hem Osmanlı'da tedavi amaçlı kullanılıyor. _Nabza göre şerbet vermek_ deyimi de buradan geliyor. 
+## Şekerin kısa tarihçesi
+
+Şeker kamışının binlerce yıldır Güney ve Güneydoğu Asya'da yetiştirildiği biliniyor. Sanskritçedeki _śarkarā_ sözcüğü zaman içinde farklı dillere uyarlanmış; İngilizcedeki _sugar_, Fransızcadaki _sucre_ ve Türkçedeki _şeker_ gibi sözcükler de aynı kökle ilişkilendiriliyor.
+
+Şeker, ticaret yolları ve Akdeniz'deki tarımsal üretim aracılığıyla Avrupa'da yaygınlaşmış. Uzun süre pahalı ve nadir bir ürün olduğu için baharat ya da ilaç gibi değerlendirilmiş. Üretimin sanayileşmesiyle birlikte ucuzlamış ve gündelik beslenmenin sıradan bir parçasına dönüşmüş.
 
 ## Şeker nedir?
 
-Şeker, genel olarak tatlandırıcı olarak kullanılan kimyasal bir bileşik. Temel olarak, şekerler; karbon, hidrojen ve oksijen atomlarından oluşan karbonhidrat molekülleridir. Karbonhidrat, canlı yapısına katılmayan, birinci dereceden enerji verici olarak kullanılan, yapı taşı da glikoz olan bir madde. Depolanma şekli bitkilerde nişasta, hayvanlarda ise glikojen şeklinde. 
+Şekerler, karbonhidratların basit formlarıdır. En sık karşılaştığımız türler arasında glikoz, fruktoz ve sükroz bulunur. Vücut glikozu temel enerji kaynaklarından biri olarak kullanır; ihtiyaç fazlasının bir bölümü glikojen olarak depolanabilir.
 
-En yaygın olarak bilinen şeker türleri glukoz, fruktoz ve sükrozdur. Bildiğimiz toz şeker, yani sakkaroz (sükroz), bir molekül **glikoz** ve bir molekül **fruktozdan** oluşuyor. Şeker pancarı ya da şeker kamışından üretiliyor. 
+Sofra şekeri olarak bildiğimiz **sükroz**, bir glikoz ve bir fruktoz molekülünden oluşur. Genellikle şeker pancarı veya şeker kamışından üretilir. Fruktoz ise meyve ve balda doğal olarak bulunmasının yanı sıra şekerli içecekler ve işlenmiş ürünlerde kullanılan tatlandırıcılarda da yer alır.
 
-Bir şeker kamışının %50'si su, o suyun da yalnızca %20'si şeker olabiliyor. Yani aslında soframıza gelen şeker, şeker kamışı bitkisinin konsantre hali.
+Burada kaynağın yanı sıra miktar ve tüketim biçimi de önemlidir. Bütün bir meyve; şekerle birlikte lif, su, vitamin ve mineraller içerir. Meyve suyu veya şekerli bir içecek ise daha kısa sürede, daha yoğun miktarda şeker tüketmeyi kolaylaştırır.
 
-Fruktoz da aynı zamanda balda, meyve suyunda ve mısır şurubunda mevcut.
+### Nişasta bazlı şeker nedir?
 
-Bir de **NBŞ** yani **Nişasta Bazlı Şekerler** var ki daha beter. NBŞ'ler genelde mısır olmak üzere çeşitli bitkilerden kimyasal yollarla üretilen endüstriyel şekerlere deniyor. Yoğun miktarda fruktoz bulunduruyorlar ve direkt tüketimden ziyade yine endüstriyel üretimlerde girdi olarak kullanılıyorlar. Örneğin meşrubatlarda, çeşitli tatlı ve şekerlemelerde görmek mümkün. Ve ne yazık ki çokça şeker pancarı kaynağımız olmasına rağmen (yanılmıyorsam dünyadaki 5. şeker pancarı üreticisiyiz) ucuz olduğu için ülkemizde son yıllarda mısır şurubu üretmek için mısır ithal edilmeye başlanmış. NBŞ'ler daha uzun raf ömrü de sağlayınca gıda üreticileri için biçilmiş kaftan olmuş.
+**Nişasta bazlı şeker (NBŞ)**, çoğunlukla mısır nişastasından üretilen glikoz ve fruktoz karışımlarının genel adıdır. Gıda endüstrisinde özellikle içecek, tatlı, şekerleme ve çeşitli paketli ürünlerde kullanılır. Ucuz olması, sıvı formda kolay işlenmesi ve ürünün yapısına uygun özellikler sağlaması üreticiler açısından tercih edilmesinin başlıca nedenleridir.
 
----
-
-## Şeker neden kötü?
-
-Alkol yani etanol, vücudunuz tarafından bir toksik yani zehir olarak algılandığı için %80'i karaciğerde parçalanıyor. 
-
-Fruktoz da aynı alkol gibi yaşamınız süresince hiç ihtiyaç duymadığınız bir madde olduğu için vücudunuz yabancı kalıyor, vücut onu bir zehir olarak algılıyor ve çoğunluğu alkol gibi karaciğerde işlem görüyor. (Glikoz tükettiğimizde (ör: ekmek ya da patates) yediğinizde bunun yalnızca ~%20'si karaciğerde parçalanıyor.)
-
-Yani fruktozun vücutta işlenme süreçleri alkol ile büyük oranda benzerlik taşıyor.
-
-Şeker diyabete, hızlı kilo alımına ve dolayısıyla obeziteye, ani duygu değişimine ve **bağımlılığa** yol açıyor.
-
-Bir deneyde bir süre boyunca farklı zamanlarda **farelere kokain ve şeker** veriliyor. Bir süre sonra kokain ve şeker aynı zamanda fareye sunuluyor ve **farelerin %94'ü şekeri [seçiyor](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1931610/#:~:text=Methodology%2FPrincipal%20findings,the%20sweet%20taste%20of%20saccharin.)**. 
-
-Şeker tüketimini azaltmak insülin seviyesinin düzelmesini, obezite, diyabet, kötü kolesterol ve kalp rahatsızlıklarının daha az görülmesini sağlıyor. Ayrıca şeker, diş çürümesine yol açan bakterilerle mücadele eden salyadaki organizmaları öldürerek dişlerin çürümesine sebep olabiliyor.
-
-**İnsülinin en önemli görevi, dolaşımdaki kan şekerini derhal dolaşımdan uzaklaştırmaktır**. Depoya gönderir ve bu da karaciğeri, göbeği ve başka bölgeleri yağlandırır.
-
-Özellikle yoğun fruktoz tüketiminde, pankreasımız bizi bu zehirden korumak için bol miktarda insülin üretmeye çalışıyor, bu da sindirimi kontrol eden hormonların daha az üretilmesine sebep oluyor. Akabinde sindirim yapılamadığı için vücut enerji üretemediğinden beyin "Yemek yemeliyim" sinyalleriyle sizi yeniden yemek yemeye sevk ediyor. **Sonuç: doymama hissi ve şişmanlama**. Ayrıca beyne doyma hissi gelmeyince çevrede yeterli gıda olmadığını düşünüyor ve daha az enerji tüketmeye başlıyor. Vücuda alınan besinleri depolamaya çalışıyor. 
-
-> Türkiye'de her 3 insandan biri obez, biri aşırı kilolu, biri de normal.
-
-Paketli gıdalarda raf ömrünü artırmak için lif oranı düşürülüyor. Örneğin bir meyve yediğinizde içerisinde fruktoz olsa da yoğun liflere sahip olduğundan diğer şekerli endüstriyel gıdalar gibi çabuk sindirilmiyor, daha uzun bir zamanda yavaş yavaş sindiriliyor. 
-
-Aynı miktarda kalori alsanız dahi protein ve yağ yerine şekere yüklendiğinizde hızlı bir şekilde kilo almaya, yağ oranında artışa ve insülin direnci geliştirmeye başlıyorsunuz.
-
-_'That Sugar Film'_ adlı belgeselde adam günlük kalori alımını aynı tutarak yediği sağlıklı yiyeceklerin bir kısmını şekerli gıdalarla değiştiriyor. 1 ay içerisinde tam 8.5 kilo alıyor ve vücut yağ oranı %7 artış gösteriyor. 
+NBŞ ile sofra şekerinin bileşimi birbirinden farklı olsa da sağlık açısından asıl dikkat edilmesi gereken nokta, toplam serbest şeker tüketimidir. Bir üründe “mısır şurubu yoktur” yazması, o ürünün otomatik olarak düşük şekerli veya sağlıklı olduğu anlamına gelmez.
 
 ---
 
-## Peki şekerle nasıl mücadele edebiliriz?
+## Fazla şeker tüketimi neden sorun olabilir?
 
-• Aldığımız ürünlerin **"İçindekiler"** kısmını detaylıca okumalıyız. Örneğin bazı dondurmalarda dondurma yazmıyor, sütlü buz yazıyor. Çünkü dondurma değil, dondurulmuş şuruplu süt tozu.
+Şekeri tek başına “zehir” olarak tanımlamak doğru değil. Sorun daha çok serbest şekerlerin sık ve yüksek miktarda tüketilmesiyle ortaya çıkıyor. Özellikle şekerli içecekler fazla enerjiyi kısa sürede almayı kolaylaştırırken katı gıdalar kadar uzun süre tokluk sağlamayabiliyor.
 
-• Paketli gıdaları azaltmaya çalışabiliriz. Her şeyin doğalı güzel. 
+Düzenli olarak ihtiyaçtan fazla enerji almak zaman içinde kilo artışına yol açabilir. Şekerli içeceklerin ve eklenmiş şekeri yüksek ürünlerin yoğun tüketimi de obezite, tip 2 diyabet, kalp-damar hastalıkları ve karaciğer yağlanması riskindeki artışla ilişkilendiriliyor. Bu ilişkiyi yalnızca tek bir besine indirgememek gerekir; toplam beslenme düzeni, hareket düzeyi, uyku ve genetik gibi birçok etken birlikte rol oynar.
 
-• Kola, gazoz, meyve suyu vb. içecekleri, şekerlemeleri ve çikolataları bırakabiliriz ya da azaltabiliriz. 
+Fruktozun önemli bir bölümü karaciğerde işlenir. Çok yüksek ve düzenli tüketim, özellikle fazla kaloriyle birlikte olduğunda, karaciğerde yağ üretimini ve trigliserit düzeylerini artırabilir. Ancak bu durum meyvenin içindeki fruktoz ile yoğun eklenmiş şekeri aynı kefeye koymak gerektiği anlamına gelmez. Meyvenin lifli yapısı tüketim hızını ve porsiyonu sınırlar; aynı zamanda başka yararlı besin öğeleri de sağlar.
 
-• Çaya şeker atmayı bırakabiliriz.
+İnsülin ise kan şekeri yükseldiğinde glikozun hücrelere alınmasına ve gerektiğinde depolanmasına yardımcı olan temel bir hormondur. İnsülini yalnızca “yağ depolayan hormon” olarak anlatmak eksik kalır. Uzun süre devam eden fazla enerji alımı ve kilo artışı, zaman içinde hücrelerin insüline verdiği yanıtı zayıflatabilir ve insülin direnci riskini artırabilir.
 
-• Portakalın suyunu sıkıp sadece şekeri vücudumuza yüklemektense posasıyla yemeyi tercih edebiliriz. 
+Şekerin “bağımlılık” oluşturduğu iddiası da dikkatli ele alınmalı. Hayvan deneylerinde tatlı tada karşı güçlü bir tercih gözlenebiliyor. Örneğin sıkça anılan bir [çalışmada](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1931610/) fareler sakarinle tatlandırılmış suyu kokaine tercih etmişti. İlgi çekici olan bu sonuç, insanlarda şekerin kokainle aynı tür bağımlılığı oluşturduğunu tek başına kanıtlamaz. İnsan yeme davranışı biyolojik, psikolojik ve çevresel birçok etkene bağlıdır.
 
-• Rafine unlu beyaz ekmek yerine tam tahıllı ekmekler tüketebiliriz.
+Fazla serbest şeker tüketimiyle ilgili en güçlü ve doğrudan bulgulardan biri de diş çürükleridir. Ağızdaki bakteriler şekeri kullanarak asit üretir; bu asit zamanla diş minesine zarar verebilir. Bu nedenle yalnızca toplam miktar değil, şekerli yiyecek ve içeceklerin gün içinde ne kadar sık tüketildiği de önemlidir.
 
-• Alternatif olarak sebze, meyve, kuruyemiş, yoğurt yiyebilir; içecek olarak da çay, kahve, ayran, şalgam ve soda tercih edebiliriz.
+Dünya Sağlık Örgütü, serbest şekerlerin günlük enerjinin yüzde 10'undan azıyla sınırlandırılmasını; mümkünse yüzde 5'in altına indirilmesini öneriyor. Yaklaşık 2.000 kalorilik bir beslenmede yüzde 10, günde 50 gram serbest şekere karşılık geliyor. Bu sınır meyve ve sebzelerin yapısında doğal olarak bulunan şekerleri değil; eklenmiş şekerleri, balı, şurupları ve meyve sularındaki şekeri kapsıyor.
+
+---
+
+## Şeker tüketimini nasıl azaltabiliriz?
+
+- Paketli ürünlerde **içindekiler listesini** ve besin değerleri tablosunu okuyabiliriz. Şeker; glikoz şurubu, fruktoz şurubu, dekstroz, malt şurubu ve benzeri farklı adlarla listelenebilir.
+
+- Kola, gazoz, enerji içeceği ve şeker eklenmiş meyve suyu gibi içecekleri azaltabiliriz. Sıvı şeker, fark etmeden yüksek miktarda şeker tüketmenin en kolay yollarından biridir.
+
+- Çay ve kahveye eklediğimiz şekeri bir anda kesmek yerine kademeli olarak azaltabiliriz.
+
+- Meyve suyu yerine meyvenin kendisini tüketebiliriz. Böylece meyvenin lifinden de yararlanır ve genellikle daha küçük bir porsiyonla doyarız.
+
+- Rafine tahıllar yerine tam tahıllı ekmek, yulaf ve bulgur gibi lif oranı daha yüksek seçeneklere yönelebiliriz.
+
+- Ara öğünlerde şekerleme ve paketli tatlılar yerine meyve, yoğurt veya kuruyemiş tercih edebiliriz.
+
+- “Şekersiz” veya “doğal” gibi ön yüz ifadelerine güvenmek yerine porsiyon miktarına ve ürünün tamamına bakabiliriz.
+
+Amaç şekeri korkulacak bir maddeye dönüştürmek değil; sık tüketilen ürünleri fark etmek ve sürdürülebilir seçimler yapmak. Ara sıra yenen bir tatlıdan çok, günlük alışkanlıkların bütünü önemlidir.
 
 ---
 
 ## Grafikler
 
-• Bu görsel de ABD'de en çok şekerli içecekleri tüketen eyaletler ile görülen çeşitli rahatsızlıkların bulunduğu eyaletler arasında pozitif bir korelasyon olduğunu gösteriyor. 
+İlk grafik, ABD'de şekerli içecek tüketimi ile bazı sağlık göstergelerinin eyaletler düzeyindeki dağılımını karşılaştırıyor. Burada görülen benzerlik bir **korelasyon**; tek başına neden-sonuç ilişkisi kurmak için yeterli değil.
 
 <p align="center">
-  <img src="../assets/images/2018/seker/abd-seker-depresyon-mutsuzluk-grafik.jpg" alt="Şeker"/>
+  <img src="../assets/images/2018/seker/abd-seker-depresyon-mutsuzluk-grafik.jpg" alt="ABD eyaletlerinde şekerli içecek tüketimi ve sağlık göstergeleri"/>
 </p>
 
-• İçeceklerdeki şeker oranının kabaca gösterimi.
+Aşağıdaki görsel, bazı içeceklerde bulunan şeker miktarını yaklaşık olarak gösteriyor. Miktarlar marka ve porsiyon büyüklüğüne göre değişebilir.
 
 <p align="center">
-  <img src="../assets/images/2018/seker/icecek-seker.jpg" alt="Şeker" height="350"/>
+  <img src="../assets/images/2018/seker/icecek-seker.jpg" alt="Bazı içeceklerdeki yaklaşık şeker miktarları" height="350"/>
 </p>
 
-• Bu fotoğraf da geçen yıl gezdiğim bir çikolata fabrikasından. Sütlü çikolatanın formülünü gösteriyor. Ve evet, %47.5 paya sahip olan şey şeker. Bu oran beyaz çikolatada %52. Bitter çikolata ise %24 şeker oranına sahip.
+Bu fotoğrafı gezdiğim bir çikolata fabrikasında çekmiştim. Sergilenen tarife göre sütlü çikolatanın yüzde 47,5'i şekerden oluşuyor. Aynı panoda bu oran beyaz çikolata için yüzde 52, bitter çikolata için ise yüzde 24 olarak verilmişti. Elbette oranlar ürüne ve tarife göre değişebilir.
 
 <p align="center">
-  <img src="../assets/images/2018/seker/cikolata-icerik-2.jpg" alt="Şeker" height="600"/>
+  <img src="../assets/images/2018/seker/cikolata-icerik-2.jpg" alt="Bir çikolata fabrikasında sergilenen sütlü çikolata bileşimi" height="600"/>
 </p>
 
---- 
+---
 
-## Videolar
+## Kaynaklar ve videolar
 
-Aşağıya faydalı olduğunu düşündüğüm ve çeşitli alıntılar yaptığım birkaç video bırakıyorum. Boş vakitlerinizde izlemenizi öneririm. 
+Aşağıda konu üzerine farklı bakış açıları sunan birkaç video ve yazı bulunuyor. Videolardaki her iddiayı kesin bilgi olarak kabul etmek yerine, güncel sağlık rehberleri ve bilimsel çalışmalarla birlikte değerlendirmekte fayda var.
 
-<iframe width="854" height="480" src="https://www.youtube.com/embed/Z5aYq0ASSHU" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
-<br>
-
- <iframe width="854" height="480" src="https://www.youtube.com/embed/f_4Q9Iv7_Ao" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe width="854" height="480" src="https://www.youtube.com/embed/Z5aYq0ASSHU" title="Şeker hakkında video 1" loading="lazy" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 <br>
 
- <iframe width="854" height="480" src="https://www.youtube.com/embed/LPxIssabhTc" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe width="854" height="480" src="https://www.youtube.com/embed/f_4Q9Iv7_Ao" title="Şeker hakkında video 2" loading="lazy" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 <br>
 
- <iframe width="854" height="480" src="https://www.youtube.com/embed/olEMIohTgzQ" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe width="854" height="480" src="https://www.youtube.com/embed/LPxIssabhTc" title="Şeker hakkında video 3" loading="lazy" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 <br>
 
-<iframe width="854" height="480" src="https://www.youtube.com/embed/HHI-7I9kD5k" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe width="854" height="480" src="https://www.youtube.com/embed/olEMIohTgzQ" title="Şeker hakkında video 4" loading="lazy" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 <br>
 
-Şu yazılara da belki bakmak istersiniz.
+<iframe width="854" height="480" src="https://www.youtube.com/embed/HHI-7I9kD5k" title="Şeker hakkında video 5" loading="lazy" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
-- **[NTV - NBŞ'den uzak durmak için 10 neden](https://www.ntv.com.tr/saglik/nisasta-bazli-seker-neden-zararli-uzak-durmak-icin-10-neden,GecIffmRDkCOtnTYhMisQg)**
-- **[BloombergHT - NBŞ raporu](http://www.bloomberght.com/yorum/irfan-donat/2099739-nisasta-bazli-seker-nbs-raporu)**
-- **[Ekşi Şeyler - Alkolle ve Sigarayla Savaştığımız Gibi Neden Net Bir Şekilde Şekerle de Savaşmalıyız?](https://seyler.eksisozluk.com/alkolle-ve-sigarayla-savastigimiz-gibi-neden-net-bir-sekilde-sekerle-de-savasmaliyiz)**
+<br>
+
+Konuyu daha ayrıntılı incelemek için:
+
+- **[Dünya Sağlık Örgütü - Yetişkinler ve çocuklar için şeker tüketimi rehberi](https://www.who.int/publications/i/item/9789241549028)**
+- **[Dünya Sağlık Örgütü - Sağlıklı beslenme bilgi notu](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)**
+- **[PLOS ONE - Yoğun tatlılık ve kokain ödülü üzerine hayvan deneyi](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1931610/)**
 
 ---
 
 ## Kapanış
 
-Umarım bu yazı az da olsa farkındalık yaratmıştır. Bu alan benim uzmanlık alanım değil, dolayısıyla yazılanlarda hatalar olabilir. İzlediğim bazı videolar ve çeşitli araştırmalar sonucunda öğrendiklerimi yazmak istedim. Denk geldiğiniz hataları ya da eklemek istediklerinizi yorumlarda paylaşırsanız hep birlikte doğrusunu öğrenmiş oluruz. 
+Umarım bu yazı, günlük hayatta ne kadar şeker tükettiğimizi fark etmek için yararlı bir başlangıç olur. Ben bir sağlık uzmanı değilim; burada yer alan bilgiler genel bilgilendirme amacı taşıyor ve kişisel tıbbi öneri yerine geçmiyor. Özel bir sağlık durumunuz varsa doktorunuza veya diyetisyeninize danışmanız en doğrusu olacaktır.
 
-Sağlıcakla kalın! 
+Sağlıcakla kalın!
